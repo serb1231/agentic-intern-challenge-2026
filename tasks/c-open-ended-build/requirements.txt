@@ -1,0 +1,2 @@
+# No runtime dependencies: the matcher uses only the Python standard library (3.9+).
+pytest>=7  # tests only
